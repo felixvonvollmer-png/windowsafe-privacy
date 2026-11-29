@@ -7,7 +7,7 @@ lang: ko
 
 **기계 번역된 텍스트입니다. 의문이 있을 경우 영어 버전이 우선합니다: https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-버전 0.1.1 · 최종 업데이트: 2026년 11월 27일
+버전 0.1.1 · 최종 업데이트: 2026년 11월 29일
 
 WindowSafe는 일반 창과 탭의 로컬 안전 사본을 보관하여, 사라진 창을 다시 열 수 있게 해 주는 Firefox 부가 기능입니다. 이 페이지에서는 무엇을 저장하고 무엇을 저장하지 않는지 쉬운 말로 설명합니다.
 

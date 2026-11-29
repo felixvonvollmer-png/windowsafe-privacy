@@ -7,7 +7,7 @@ lang: nl
 
 **Automatisch vertaalde tekst. In geval van twijfel geldt de Engelse versie: https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-Versie 0.1.1 · Laatst bijgewerkt: 27 november 2026
+Versie 0.1.1 · Laatst bijgewerkt: 29 november 2026
 
 WindowSafe is een Firefox-add-on die een lokale veiligheidskopie bewaart van je gewone vensters en tabbladen, zodat je een verloren venster weer kunt openen. Deze pagina legt in gewone woorden uit wat de add-on opslaat en wat niet.
 

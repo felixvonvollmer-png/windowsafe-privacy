@@ -7,7 +7,7 @@ lang: fr
 
 **Texte traduit automatiquement. En cas de doute, la version anglaise fait foi : https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-Version 0.1.1 · Dernière mise à jour : 27 novembre 2026
+Version 0.1.1 · Dernière mise à jour : 29 novembre 2026
 
 WindowSafe est un module complémentaire de Firefox qui conserve une copie de sauvegarde locale de vos fenêtres et onglets normaux, afin que vous puissiez rouvrir une fenêtre perdue. Cette page explique en termes simples ce qu’il enregistre et ce qu’il n’enregistre pas.
 

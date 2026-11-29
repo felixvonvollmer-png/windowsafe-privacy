@@ -7,7 +7,7 @@ lang: pl
 
 **Tekst przetłumaczony maszynowo. W razie wątpliwości obowiązuje wersja angielska: https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-Wersja 0.1.1 · Ostatnia aktualizacja: 27 listopada 2026
+Wersja 0.1.1 · Ostatnia aktualizacja: 29 listopada 2026
 
 WindowSafe to dodatek do Firefoksa, który przechowuje lokalną kopię bezpieczeństwa Twoich zwykłych okien i kart, dzięki czemu możesz ponownie otworzyć utracone okno. Ta strona prostymi słowami wyjaśnia, co dodatek zapisuje, a czego nie.
 

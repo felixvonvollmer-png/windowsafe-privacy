@@ -7,7 +7,7 @@ lang: zh-CN
 
 **机器翻译文本。如有疑问，以英文版为准：https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-版本 0.1.1 · 最后更新：2026 年 11 月 27 日
+版本 0.1.1 · 最后更新：2026 年 11 月 29 日
 
 WindowSafe 是一款 Firefox 附加组件，它会为您的普通窗口和标签页保留一份本地安全副本，以便您重新打开丢失的窗口。本页用通俗的语言说明它会存储什么、不会存储什么。
 

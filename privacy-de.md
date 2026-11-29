@@ -8,7 +8,7 @@ lang: de
 [English version](privacy-en.html)
 
 
-Version 0.1.1 · Stand: 27. November 2026
+Version 0.1.1 · Stand: 29. November 2026
 
 WindowSafe ist ein Firefox-Add-on, das eine lokale Sicherheitskopie Ihrer normalen Fenster und Tabs anlegt, damit Sie ein verlorenes Fenster wieder öffnen können. Diese Seite erklärt in einfachen Worten, was gespeichert wird und was nicht.
 

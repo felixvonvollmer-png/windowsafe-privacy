@@ -7,7 +7,7 @@ lang: es
 
 **Texto traducido automáticamente. En caso de duda, prevalece la versión en inglés: https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-Versión 0.1.1 · Última actualización: 27 de noviembre de 2026
+Versión 0.1.1 · Última actualización: 29 de noviembre de 2026
 
 WindowSafe es un complemento de Firefox que guarda una copia de seguridad local de sus ventanas y pestañas normales, para que pueda volver a abrir una ventana que se haya perdido. Esta página explica con palabras sencillas qué guarda y qué no guarda.
 

@@ -7,7 +7,7 @@ lang: tr
 
 **Makine çevirisidir. Şüphe durumunda İngilizce sürüm geçerlidir: https://felixvonvollmer-png.github.io/windowsafe-privacy/privacy-en.html**
 
-Sürüm 0.1.1 · Son güncelleme: 27 Kasım 2026
+Sürüm 0.1.1 · Son güncelleme: 29 Kasım 2026
 
 WindowSafe, normal pencerelerinizin ve sekmelerinizin yerel bir güvenlik kopyasını tutan bir Firefox eklentisidir; böylece kaybolan bir pencereyi yeniden açabilirsiniz. Bu sayfa, neyi sakladığını ve neyi saklamadığını sade bir dille açıklar.
 
